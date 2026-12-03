@@ -1,0 +1,9 @@
+gurobipy
+osmnx
+pandas
+numpy
+matplotlib
+scipy
+geopandas
+networkx
+jupyter
